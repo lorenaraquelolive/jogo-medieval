@@ -6,7 +6,7 @@ Projeto prático da disciplina de **Jogos 2D** da **Residência em Games (CT-TIC
 
 ---
 
-## 🎮 Sobre o jogo
+##  Sobre o jogo
 
 O jogador controla um cavaleiro que corre, pula e dá *dash* pelos salões de uma cripta iluminada por tochas. No caminho ele:
 
@@ -18,7 +18,7 @@ O jogador controla um cavaleiro que corre, pula e dá *dash* pelos salões de um
 
 O objetivo é encontrar a **Chave Real** e usá-la no **Portão do Trono** no menor tempo possível.
 
-## 🕹️ Controles
+##  Controles
 
 | Ação | Tecla |
 |---|---|
@@ -31,18 +31,18 @@ O objetivo é encontrar a **Chave Real** e usá-la no **Portão do Trono** no me
 | Pular cutscene | `Esc` |
 | Reiniciar após Game Over | `R` |
 
-## 🎒 Itens
+##  Itens
 
 | Item | Efeito |
 |---|---|
-| 🧪 **Poção de Vida** | Recupera corações |
-| 👢 **Botas de Agilidade** | Aumenta a velocidade por alguns segundos |
-| 🛡️ **Escudo Rúnico** | Bloqueia o próximo dano por alguns segundos |
-| 🗝️ **Chave Real** | Abre o Portão do Trono e conclui a fase |
+|  **Poção de Vida** | Recupera corações |
+|  **Botas de Agilidade** | Aumenta a velocidade por alguns segundos |
+|  **Escudo Rúnico** | Bloqueia o próximo dano por alguns segundos |
+|  **Chave Real** | Abre o Portão do Trono e conclui a fase |
 
 ---
 
-## ✅ Requisitos da atividade
+##  Requisitos da atividade
 
 | Requisito | Como foi atendido |
 |---|---|
@@ -58,7 +58,7 @@ O objetivo é encontrar a **Chave Real** e usá-la no **Portão do Trono** no me
 
 ---
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - **Unity 6** (`6000.6.5f1`), Universal Render Pipeline (URP)
 - **Input System** (novo sistema de entrada)
@@ -67,7 +67,7 @@ O objetivo é encontrar a **Chave Real** e usá-la no **Portão do Trono** no me
 - **Timeline**
 - C#
 
-## 🚀 Como abrir e jogar
+##  Como abrir e jogar
 
 1. Clone o repositório:
    ```bash
@@ -93,7 +93,7 @@ O construtor (`Assets/Editor/LevelBuilder.cs`) faz tudo isto e salva o resultado
 
 ---
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 Assets/
@@ -116,7 +116,7 @@ Assets/
 └── Textures/       # Texturas de pedra e bronze
 ```
 
-## ✨ Game feel
+##  Game feel
 
 - *Squash & stretch* ao pular e aterrissar, poeira ao tocar o chão e rastro no *dash*
 - Câmera com antecipação do movimento e tremor ao receber dano
@@ -127,17 +127,13 @@ Assets/
 
 ---
 
-## 👥 Equipe
+##  Equipe
 
 | Integrante | Papel |
 |---|---|
 | **Lorena** ([lorenaraquelolive](https://github.com/lorenaraquelolive)) | Programação da jogabilidade (jogador, itens, obstáculos, GameManager) e Menu Inicial |
 | **Jonas Gabriel dos Santos Ribeiro** | Montagem do cenário 2.5D, Tilemaps, iluminação, HUD, inventário visual, efeitos, áudio e cutscene |
 
-## 📦 Entrega
 
-O projeto é entregue compactado em `.zip` com as pastas **`Assets`**, **`Packages`** e **`ProjectSettings`**, sem a pasta `Library`. Junto vai um vídeo de 1 a 2 minutos mostrando a jogabilidade.
-
----
 
 <sub>Projeto acadêmico, sem fins comerciais. Toda a arte e os sons foram criados para este projeto.</sub>
